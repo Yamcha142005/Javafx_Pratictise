@@ -1,0 +1,50 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Exo1",
+            "request": "launch",
+            "mainClass": "sample.Exo1",
+            "projectName": "JavaFx_Practise_f5524aa4"
+        },
+        {
+            "type": "java",
+            "name": "Exo3",
+            "request": "launch",
+            "mainClass": "sample.Exo3",
+            "projectName": "JavaFx_Practise_f5524aa4"
+        },
+        {
+            "type": "java",
+            "name": "Exo3",
+            "request": "launch",
+            "mainClass": "sample.Exo3",
+            "projectName": "JavaFx_Practise_aa8e039b",
+            "vmArgs": "--module-path C:/MyProgram/JavaFX/javafx_21sdk/lib --add-modules javafx.controls,javafx.fxml"
+        },
+        {
+            "type": "java",
+            "name": "Exo2",
+            "request": "launch",
+            "mainClass": "sample.Exo2",
+            "projectName": "JavaFx_Practise_aa8e039b",
+            "vmArgs": "--module-path C:/MyProgram/JavaFX/javafx_21sdk/lib --add-modules javafx.controls,javafx.fxml"
+        },
+        {
+            "type": "java",
+            "name": "Exo1",
+            "request": "launch",
+            "mainClass": "sample.Exo1",
+            "projectName": "JavaFx_Practise_aa8e039b",
+            "vmArgs": "--module-path C:/MyProgram/JavaFX/javafx_21sdk/lib --add-modules javafx.controls,javafx.fxml"
+        },
+        {
+            "type": "java",
+            "name": "Run JavaFX",
+            "request": "launch",
+            "mainClass": "sample.Main",
+            "vmArgs": "--module-path C:/MyProgram/JavaFX/javafx_21sdk/lib --add-modules javafx.controls,javafx.fxml"
+        }
+    ]
+}
